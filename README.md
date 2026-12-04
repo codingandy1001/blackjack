@@ -1,2 +1,3 @@
-# blackjack
-a program for playing blackjack (simplified)
+# the simplified blackjack
+We assume there are infinite decks of cards and the Aces are counted as 11 points always. J, Q and K are counted as 10 points and other cards worth the same as their face points. In the game, dealer  shows you one card, and you continue to draw your cards as you wish. If your (accumulative) points are beyond 21(bust), you lose and game over. If you have 21points for the first two cards, called blackjack, you win and game over.
+Otherwise, after you are done, the dealer shall continue to draw cards till his points are at least 17, and whoever has the higher points wins (bust always loses) and equal points make a tie.
